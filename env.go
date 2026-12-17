@@ -1,8 +1,10 @@
-// Package env provides auto-tagged environment access: on !wasm it reads
-// the process environment (os.Getenv + .env fallback), on wasm it reads
-// Cloudflare's context.env via syscall/js. No injection, no Reader —
-// the build tag selects the implementation.
+// Package env reads the environment of a server, a tool or a test: the process environment, KEY_FILE, a .env file
+// and the module's keyring, in that order. It is server code: a Cloudflare Worker reads its bindings from its own
+// runtime (webtyp.com/cloudflare), never through env.
 package env
+
+// AppDomain is the environment variable naming the app's public domain (e.g. "app.example.com").
+const AppDomain = "APP_DOMAIN"
 
 // Get returns the value of key or "" if unset.
 func Get(key string) string {

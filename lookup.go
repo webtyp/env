@@ -1,5 +1,3 @@
-//go:build !wasm
-
 package env
 
 import (
@@ -72,13 +70,12 @@ func Lookup(key string) (string, bool) {
 	return lookupEnvFileAndKeyring(key, defaultDotEnvPath, ".")
 }
 
-// Set sets key to value in the process environment. Only available on !wasm.
+// Set sets key to value in the process environment.
 func Set(key, value string) error {
 	return os.Setenv(key, value)
 }
 
 // Arg returns the value for -key=value or -key value in os.Args (skipping argv[0]).
-// Only available on !wasm; wasm has no argv.
 func Arg(key string) string {
 	prefix := "-" + key + "="
 	args := os.Args[1:]
