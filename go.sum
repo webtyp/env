@@ -1,12 +1,6 @@
-webtyp.com/await v0.1.2 h1:0rZLLCvu+y/8CJU0YH2ZGi/OLygZwZTBJIrGi0+Z0Fg=
-webtyp.com/await v0.1.2/go.mod h1:SiF0Y5G9XEnN5u6SISxLU4GW/8y9ENR1K3fQF1uHMCQ=
-webtyp.com/base64 v0.0.6 h1:Tkr9Y/s3RLa6yuatk5Tdwdc90NhDP6pNYO1HQG9iIHM=
-webtyp.com/base64 v0.0.6/go.mod h1:wH2ocJ0rKbTo34XLsDryH9STDu0Jm2gQXasjh5wDwEw=
 webtyp.com/dbus v0.1.1 h1:JWHoXKwpMIDtPunf3Wfvx+BBEZROCw7Izmg74CXv7cg=
 webtyp.com/dbus v0.1.1/go.mod h1:3eqxlJCF9tMB7q3c9mI2bd4oLjGwuI3cuysRWiwStvo=
-webtyp.com/fmt v1.0.2 h1:otV3cuFjSfn1c2s5l8nNd60+ycW5ffPgfptXHZLYGUM=
-webtyp.com/fmt v1.0.2/go.mod h1:FmTxx713R45J21kbH5JOmKGaaCap3fJPA9Yl2n4Ch7U=
-webtyp.com/keyring v0.2.11 h1:k4NIcNuCN9t0bCwBumyZ7/hJRF/htZEkRWdNX6iGzgw=
-webtyp.com/keyring v0.2.11/go.mod h1:TRcdrGDlkRiW/D18tGh1Emn8C0oSk8yx4CyqJ9jy05w=
-webtyp.com/webauthn v0.1.16 h1:JgR4KiUgwnb0wmCTHjayiyWQEhV1BTAzEqeFwnmALZg=
-webtyp.com/webauthn v0.1.16/go.mod h1:U3ea6ePslpyNWtMyweq+NAslSaU+J9v1HYO3tGZwdvQ=
+webtyp.com/fmt v1.0.3 h1:Tb9ZRKOwrRpy+ySEC9mXDEXRH+nsKZA4QZhdmw2hC8I=
+webtyp.com/fmt v1.0.3/go.mod h1:FmTxx713R45J21kbH5JOmKGaaCap3fJPA9Yl2n4Ch7U=
+webtyp.com/keyring v0.2.13 h1:2q6ca8WZ9v09rTf5XGlzQbhCggLvMMNyYS2LfneY74Y=
+webtyp.com/keyring v0.2.13/go.mod h1:mLIPvDMyA8kpP4pfx8UVHt9RKG5ZSk0Z13yUlbjz+JM=
