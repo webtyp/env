@@ -2,5 +2,5 @@ webtyp.com/dbus v0.1.1 h1:JWHoXKwpMIDtPunf3Wfvx+BBEZROCw7Izmg74CXv7cg=
 webtyp.com/dbus v0.1.1/go.mod h1:3eqxlJCF9tMB7q3c9mI2bd4oLjGwuI3cuysRWiwStvo=
 webtyp.com/fmt v1.0.3 h1:Tb9ZRKOwrRpy+ySEC9mXDEXRH+nsKZA4QZhdmw2hC8I=
 webtyp.com/fmt v1.0.3/go.mod h1:FmTxx713R45J21kbH5JOmKGaaCap3fJPA9Yl2n4Ch7U=
-webtyp.com/keyring v0.2.15 h1:PFrERKQ//Qm5bAWWtkIZen1eLgaDvN3sizb6Fs/vT10=
-webtyp.com/keyring v0.2.15/go.mod h1:2xKyEo/iubawvOExeAcuO8lUepPsv7on2YuZGwyzTTk=
+webtyp.com/keyring v0.2.16 h1:rLg+TMt9GVTARMdWfEX1VDjfoxzPQDCpNtItwoL9a1U=
+webtyp.com/keyring v0.2.16/go.mod h1:2xKyEo/iubawvOExeAcuO8lUepPsv7on2YuZGwyzTTk=
