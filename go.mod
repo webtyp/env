@@ -3,8 +3,8 @@ module webtyp.com/env
 go 1.26.8
 
 require (
-	webtyp.com/fmt v1.0.3
-	webtyp.com/keyring v0.2.19
+	webtyp.com/fmt v1.0.6
+	webtyp.com/keyring v0.2.20
 )
 
 require webtyp.com/dbus v0.1.1 // indirect
